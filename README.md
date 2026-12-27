@@ -4,35 +4,9 @@
 
 English | [한국어](README.ko.md)
 
-```text
- ▐▛███▜▌   Claude Code v2.1.358
-▝▜█████▛▘  Claude Pro
-  ▘▘ ▝▝    ~/my-project
+![The board opens beside the chat, the model is switched with a click, and to-dos and subagents update as Claude works](assets/demo.gif)
 
- Model Opus 5.6 ▾   Effort medium ▾
-╭──────────────────────────────────────╮
-│ Rate Limits                          │
-│ 5-hour   ━━━━━━━━━━━━━━━━━━━━━   4% │
-│          Resets in 3h 50m            │
-│ Weekly   ━━━━━━━━━━━━━━━━━━━━━   5% │
-│          Resets in 5d 5h             │
-╰──────────────────────────────────────╯
-╭──────────────────────────────────────╮
-│ Context Window                       │
-│ Context  ━━━━━━━━━━━━━━━━━━━━━  16% │
-╰──────────────────────────────────────╯
-╭──────────────────────────────────────╮
-│ Todo  1/3 done                       │
-│ ✓ Read the existing code             │
-│ ▶ Build the login screen             │
-│ ○ Run the tests                      │
-╰──────────────────────────────────────╯
-╭──────────────────────────────────────╮
-│ Subagents                            │
-│ Running  Explore  2m 15s             │
-│   Find the auth code                 │
-╰──────────────────────────────────────╯
-```
+<sub>A real session. Waiting time is sped up.</sub>
 
 ## Install
 
