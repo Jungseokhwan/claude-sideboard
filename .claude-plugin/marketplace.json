@@ -1,0 +1,13 @@
+{
+  "name": "claude-sideboard",
+  "owner": {
+    "name": "Jungseokhwan"
+  },
+  "plugins": [
+    {
+      "name": "status-board",
+      "source": "./",
+      "description": "A clickable side pane for Claude Code: rate limits, context window, to-dos and subagents."
+    }
+  ]
+}

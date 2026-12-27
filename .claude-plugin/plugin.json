@@ -1,0 +1,21 @@
+{
+  "name": "status-board",
+  "version": "0.1.0",
+  "description": "A clickable side pane for Claude Code: rate limits, context window, to-dos and subagents at a glance. Switch model and effort with a click.",
+  "author": {
+    "name": "Jungseokhwan"
+  },
+  "homepage": "https://github.com/Jungseokhwan/claude-sideboard",
+  "repository": "https://github.com/Jungseokhwan/claude-sideboard",
+  "license": "MIT",
+  "keywords": [
+    "status",
+    "sidebar",
+    "hud",
+    "rate-limits",
+    "context-window",
+    "todo",
+    "subagents"
+  ],
+  "types": "./types/index.d.ts"
+}
