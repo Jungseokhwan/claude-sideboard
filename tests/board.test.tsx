@@ -269,11 +269,11 @@ test('fits narrow and wide panes, docked or inline', async ($, on) => {
     }
 })
 
-test('home folders of Windows, macOS and Linux are shortened', async ($, on) => {
+test('paths under home are shortened, home itself is shown in full', async ($, on) => {
   const seen = engine(on, FULL)
   for (const [cwd, shown] of [
-    ['C:\\Users\\me', '~'], ['C:\\Users\\me\\dev', '~\\dev'], ['/Users/me/dev', '~/dev'],
-    ['/home/me/dev', '~/dev'], ['/c/Users/me/dev', '~/dev'], ['/mnt/c/Users/me/dev', '/mnt/c/Users/me/dev'], ['/srv/app', '/srv/app'], ['/home/me', '~'],
+    ['C:\\Users\\me', 'C:\\Users\\me'], ['C:\\Users\\me\\dev', '~\\dev'], ['/Users/me/dev', '~/dev'],
+    ['/home/me/dev', '~/dev'], ['/c/Users/me/dev', '~/dev'], ['/mnt/c/Users/me/dev', '/mnt/c/Users/me/dev'], ['/srv/app', '/srv/app'], ['/home/me', '/home/me'],
   ] as const) {
     seen.cwd = cwd
     const ui = await $.ui.mount(pane('terminal'))

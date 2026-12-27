@@ -97,9 +97,9 @@ const WIDE = /[\p{Script=Hangul}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katak
 const cellsOf = (text: string) =>
   [...text].reduce((sum, ch) => sum + (WIDE.test(ch) ? 2 : 1), 0)
 
-/** Shortens the home folder to ~ and cuts the front, so the current folder stays visible. */
+/** Shortens paths under home to ~ (home itself stays in full) and cuts the front, so the current folder stays visible. */
 function shortPath(path: string, room: number): string {
-  const short = path.replace(/^([A-Za-z]:[\\/]Users|[/][a-z][/]Users|[/]Users|[/]home)[\\/][^\\/]+/, '~')
+  const short = path.replace(/^([A-Za-z]:[\\/]Users|[/][a-z][/]Users|[/]Users|[/]home)[\\/][^\\/]+(?=[\\/].)/, '~')
   if (cellsOf(short) <= room) return short
   const chars = [...short]
   while (chars.length > 1 && cellsOf(chars.join('')) > room - 1) chars.shift()
